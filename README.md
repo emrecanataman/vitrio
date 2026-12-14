@@ -1,7 +1,12 @@
-# Vitrio
+# Vitrio - Mini Katalog Uygulaması
+
+![Vitrio logosu](assets/images/brand/vitrio-logo.png)
+
+Flutter ve Dart ile eğitim ve pratik amacıyla geliştirilen Android katalog uygulaması.
 
 Android için çevrimdışı teknoloji kataloğu. Ürünleri fotoğraflarından keşfedin,
 ada göre arayın, USD fiyatına göre süzün ve teknik özelliklerini inceleyin.
+Ürün detayları, sepet adedi ve checkout simülasyonu içerir.
 
 ## Ortam
 
@@ -43,3 +48,15 @@ USB hata ayıklaması açık ARM64 telefonu bağlayın ve bilgisayarı yetkilend
 ## Sepet
 
 Ürün detayından sepete ekleyin. Sepette adet değiştirin veya ürünü çıkarın. Siparişi tamamla yalnızca yerel simülasyondur, gerçek ödeme yapılmaz.
+
+## Ekran görüntüleri
+
+Gerçek Samsung cihazından alınan [boş sepet](docs/screenshots/empty_cart.png) ve
+[checkout bildirimi](docs/screenshots/checkout.png) görüntüleri. WantAPI görselleri
+içeren katalog görüntüleri yeniden dağıtım izni doğrulanmadığından burada yayımlanmaz.
+
+## Kaynak
+
+Ürün verileri ve görselleri proje yönergesindeki [WantAPI](https://wantapi.com/products.php)
+kaynağından yerel eğitim kullanımı için alınır. Kaynağa atıf, kamuya açık yeniden
+dağıtım izni anlamına gelmez.

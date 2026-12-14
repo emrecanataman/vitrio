@@ -19,7 +19,12 @@ enum _Price {
 
   bool accepts(Product product) {
     if (this == all) return true;
-    final amount = priceCents(product) ~/ 100;
+    int amount;
+    try {
+      amount = priceCents(product) ~/ 100;
+    } on FormatException {
+      return false;
+    }
     return this ==
         (amount < 500
             ? low
