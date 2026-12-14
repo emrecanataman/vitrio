@@ -53,17 +53,22 @@ USB hata ayıklaması açık ARM64 telefonu bağlayın ve bilgisayarı yetkilend
 
 <table>
   <tr>
+    <td align="center"><img src="docs/screenshots/main_screen.png" alt="Ana ekran" width="240"></td>
+    <td align="center"><img src="docs/screenshots/filter.png" alt="Filtre uygulanması" width="240"></td>
+    <td align="center"><img src="docs/screenshots/cart.png" alt="Dolu sepet ekranı" width="240"></td>
     <td align="center"><img src="docs/screenshots/empty_cart.png" alt="Boş sepet ekranı" width="240"></td>
     <td align="center"><img src="docs/screenshots/checkout.png" alt="Checkout bildirimi" width="240"></td>
   </tr>
   <tr>
+    <td align="center">Ana ekran</td>
+    <td align="center">Filtre uygulanması</td>
+    <td align="center">Dolu sepet</td>
     <td align="center">Boş sepet</td>
     <td align="center">Checkout bildirimi</td>
   </tr>
 </table>
 
-Gerçek Samsung cihazından alınmıştır. WantAPI görselleri içeren katalog, fiyat filtresi
-ve dolu sepet görüntüleri yeniden dağıtım izni doğrulanmadığından burada yayımlanmaz.
+Gerçek Samsung cihazından alınmıştır. 
 
 ## Kaynak
 
