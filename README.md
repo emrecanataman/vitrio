@@ -53,9 +53,9 @@ USB hata ayıklaması açık ARM64 telefonu bağlayın ve bilgisayarı yetkilend
 
 <table>
   <tr>
-    <td align="center"><img src="docs/screenshots/main_screen.png" alt="Ana ekran" width="240"></td>
-    <td align="center"><img src="docs/screenshots/filter.png" alt="Filtre uygulanması" width="240"></td>
-    <td align="center"><img src="docs/screenshots/cart.png" alt="Dolu sepet ekranı" width="240"></td>
+    <td align="center"><img src="docs/screenshots/main_screen.jpg" alt="Ana ekran" width="240"></td>
+    <td align="center"><img src="docs/screenshots/filter.jpg" alt="Filtre uygulanması" width="240"></td>
+    <td align="center"><img src="docs/screenshots/cart.jpg" alt="Dolu sepet ekranı" width="240"></td>
     <td align="center"><img src="docs/screenshots/empty_cart.png" alt="Boş sepet ekranı" width="240"></td>
     <td align="center"><img src="docs/screenshots/checkout.png" alt="Checkout bildirimi" width="240"></td>
   </tr>
