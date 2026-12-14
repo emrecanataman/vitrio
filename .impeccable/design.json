@@ -1,0 +1,185 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-14T21:05:12+03:00",
+  "title": "Design System: Kareç",
+  "extensions": {
+    "colorMeta": {
+      "primary": {
+        "role": "primary",
+        "canonical": "#337475",
+        "displayName": "Petrol",
+        "tonalRamp": [
+          "oklch(15% 0.016 180)",
+          "oklch(26% 0.032 180)",
+          "oklch(38% 0.048 180)",
+          "oklch(49% 0.064 180)",
+          "oklch(61% 0.064 180)",
+          "oklch(72% 0.048 180)",
+          "oklch(84% 0.032 180)",
+          "oklch(95% 0.016 180)"
+        ]
+      },
+      "secondary": {
+        "role": "secondary",
+        "canonical": "#FF9900",
+        "displayName": "Turuncu",
+        "tonalRamp": [
+          "oklch(15% 0.035 65)",
+          "oklch(26% 0.07 65)",
+          "oklch(38% 0.105 65)",
+          "oklch(49% 0.14 65)",
+          "oklch(61% 0.14 65)",
+          "oklch(72% 0.105 65)",
+          "oklch(84% 0.07 65)",
+          "oklch(95% 0.035 65)"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "canonical": "#232F3E",
+        "displayName": "Lacivert",
+        "tonalRamp": [
+          "oklch(15% 0.007 250)",
+          "oklch(26% 0.014 250)",
+          "oklch(38% 0.021 250)",
+          "oklch(49% 0.028 250)",
+          "oklch(61% 0.028 250)",
+          "oklch(72% 0.021 250)",
+          "oklch(84% 0.014 250)",
+          "oklch(95% 0.007 250)"
+        ]
+      },
+      "surface": {
+        "role": "neutral",
+        "canonical": "#FFFFFF",
+        "displayName": "Beyaz",
+        "tonalRamp": [
+          "oklch(15% 0 0)",
+          "oklch(26% 0 0)",
+          "oklch(38% 0 0)",
+          "oklch(49% 0 0)",
+          "oklch(61% 0 0)",
+          "oklch(72% 0 0)",
+          "oklch(84% 0 0)",
+          "oklch(95% 0 0)"
+        ]
+      },
+      "field": {
+        "role": "neutral",
+        "canonical": "#F2F2F2",
+        "displayName": "Açık gri",
+        "tonalRamp": [
+          "oklch(15% 0 0)",
+          "oklch(26% 0 0)",
+          "oklch(38% 0 0)",
+          "oklch(49% 0 0)",
+          "oklch(61% 0 0)",
+          "oklch(72% 0 0)",
+          "oklch(84% 0 0)",
+          "oklch(95% 0 0)"
+        ]
+      },
+      "muted": {
+        "role": "neutral",
+        "canonical": "#526170",
+        "displayName": "Gri mavi",
+        "tonalRamp": [
+          "oklch(15% 0.008 250)",
+          "oklch(26% 0.016 250)",
+          "oklch(38% 0.024 250)",
+          "oklch(49% 0.032 250)",
+          "oklch(61% 0.032 250)",
+          "oklch(72% 0.024 250)",
+          "oklch(84% 0.016 250)",
+          "oklch(95% 0.008 250)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "headlineSmall": {
+        "displayName": "Detayda ürün adı",
+        "purpose": "Detayda ürün adı"
+      },
+      "titleLarge": {
+        "displayName": "Detayda fiyat ve boş liste başlığı",
+        "purpose": "Detayda fiyat ve boş liste başlığı"
+      },
+      "titleMedium": {
+        "displayName": "Ürün adı, liste fiyatı ve bölüm başlıkları",
+        "purpose": "Ürün adı, liste fiyatı ve bölüm başlıkları"
+      },
+      "bodyLarge": {
+        "displayName": "Açıklama ve teknik değerler",
+        "purpose": "Açıklama ve teknik değerler"
+      },
+      "bodyMedium": {
+        "displayName": "Kısa tanıtım ve özellik adları",
+        "purpose": "Kısa tanıtım ve özellik adları"
+      },
+      "labelLarge": {
+        "displayName": "Fiyat düğmesi",
+        "purpose": "Fiyat düğmesi"
+      }
+    }
+  },
+  "components": [
+    {
+      "name": "Ürün ara",
+      "kind": "input",
+      "refersTo": "search",
+      "description": "Ürün ara",
+      "html": "<label class=\"ds-search\"><svg aria-hidden=\"true\" width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><path d=\"M16 16l5 5M17 10a7 7 0 1 1-14 0 7 7 0 1 1 14 0\"/></svg><input placeholder=\"Ürün ara\" aria-label=\"Ürün ara\"></label>",
+      "css": ".ds-search{display:inline-flex;align-items:center;gap:6px;min-height:48px;border:0;border-radius:10px;background:white;color:#232f3e;padding:0 12px;font:14px sans-serif;background:#f2f2f2;color:#526170}.ds-search:hover{filter:brightness(.97)}.ds-search:focus-visible{outline:2px solid #337475}.ds-search:active{opacity:.85}.ds-search input{border:none;background:transparent;font:16px sans-serif;min-width:0}.ds-search:focus-within{outline:2px solid #337475}"
+    },
+    {
+      "name": "Fiyat",
+      "kind": "button",
+      "refersTo": "filter",
+      "description": "Fiyat",
+      "html": "<button class=\"ds-filter\"><svg aria-hidden=\"true\" width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><path d=\"M3 7h7m4 0h7M10 4v6M3 17h12m0-3v6m0-3h6\"/></svg> Fiyat</button>",
+      "css": ".ds-filter{display:inline-flex;align-items:center;gap:6px;min-height:48px;border:0;border-radius:10px;background:white;color:#232f3e;padding:0 12px;font:14px sans-serif;background:#ff9900;font-weight:700}.ds-filter:hover{filter:brightness(.97)}.ds-filter:focus-visible{outline:2px solid #337475}.ds-filter:active{opacity:.85}"
+    },
+    {
+      "name": "Ürün etiketi",
+      "kind": "card",
+      "refersTo": "product",
+      "description": "Ürün etiketi",
+      "html": "<button class=\"ds-product\"><b>Model</b><span>Kısa tanıtım</span><b style=\"color:#337475\">USD</b></button>",
+      "css": ".ds-product{display:inline-flex;align-items:center;gap:6px;min-height:48px;border:0;border-radius:10px;background:white;color:#232f3e;padding:0 12px;font:14px sans-serif;flex-direction:column;align-items:start;font-size:16px;padding:0}.ds-product:hover{filter:brightness(.97)}.ds-product:focus-visible{outline:2px solid #337475}.ds-product:active{opacity:.85}.ds-product span{font-size:14px;color:#526170}"
+    },
+    {
+      "name": "Tüm ürünleri göster",
+      "kind": "button",
+      "refersTo": "reset",
+      "description": "Tüm ürünleri göster",
+      "html": "<button class=\"ds-reset\">Tüm ürünleri göster</button>",
+      "css": ".ds-reset{display:inline-flex;align-items:center;gap:6px;min-height:48px;border:0;border-radius:10px;background:white;color:#232f3e;padding:0 12px;font:14px sans-serif;color:#337475}.ds-reset:hover{filter:brightness(.97)}.ds-reset:focus-visible{outline:2px solid #337475}.ds-reset:active{opacity:.85}"
+    },
+    {
+      "name": "Ürün detayı",
+      "kind": "nav",
+      "refersTo": "detail-bar",
+      "description": "Ürün detayı",
+      "html": "<button class=\"ds-detail-bar\" aria-label=\"Geri\"><svg aria-hidden=\"true\" width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><path d=\"M20 12H4m8-8-8 8 8 8\"/></svg> Ürün detayı</button>",
+      "css": ".ds-detail-bar{display:inline-flex;align-items:center;gap:6px;min-height:48px;border:0;border-radius:10px;background:white;color:#232f3e;padding:0 12px;font:14px sans-serif;font-size:22px;gap:20px}.ds-detail-bar:hover{filter:brightness(.97)}.ds-detail-bar:focus-visible{outline:2px solid #337475}.ds-detail-bar:active{opacity:.85}"
+    }
+  ],
+  "narrative": {
+    "northStar": "Sergi etiketi",
+    "overview": "Kareç’te her ürünün kendi alanı var. Beyaz zeminde kare fotoğrafın hemen altında model adı ve kısa tanıtım yer alır.\n\nYan yana duran ürünlerin fiyatları aynı hizada biter. Detaya geçince aynı fotoğraf büyür ve etiketin altında teknik bilgiler açılır.",
+    "keyCharacteristics": [
+      "Tam kadraj fotoğraf",
+      "Çerçevesiz iki sütun",
+      "Petrol rengi fiyatlar"
+    ],
+    "rules": [],
+    "dos": [
+      "WantAPI fotoğraflarını özgün oranlarında göster.",
+      "Metin büyüdüğünde ürün satırının yüksekliğini artır."
+    ],
+    "donts": [
+      "Fotoğrafın üzerine fiyat veya rozet bindirme.",
+      "Ürünleri gölgeyle ayırma."
+    ]
+  }
+}

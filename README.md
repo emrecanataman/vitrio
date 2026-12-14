@@ -1,6 +1,7 @@
-# Mini Katalog
+# Kareç
 
-Android için Flutter uygulaması. Yerel JSON dosyasını okur ve yüklenen ürün sayısını gösterir.
+Android için çevrimdışı teknoloji kataloğu. Ürünleri fotoğraflarından keşfedin,
+ada göre arayın, USD fiyatına göre süzün ve teknik özelliklerini inceleyin.
 
 ## Ortam
 
@@ -14,8 +15,14 @@ Proje kökünde `assets/data/` dizinini oluşturun. [WantAPI ürün yanıtını]
 değiştirmeden UTF-8 olarak `assets/data/products.json` yoluna kaydedin.
 Kök nesnede `status` değeri `success`, `data` alanı bir ürün listesi olmalıdır.
 Kaynak eğitim ve test amaçlıdır. Yeniden dağıtım izni doğrulanmadığından JSON ve
-WantAPI görsellerini Git'e eklemeyin. Yerel WantAPI görselleri için ayrılan yol
-`assets/images/wantapi/` dizinidir. Bu sürüm görsel gerektirmez.
+WantAPI görsellerini Git'e eklemeyin.
+
+`assets/images/wantapi/` dizinini oluşturun. [Bannerı](https://wantapi.com/assets/banner.png)
+`banner.png` adıyla bu dizine kaydedin. `data` listesindeki her ürünün `image`
+adresini açıp özgün dosya adını koruyarak aynı dizine kaydedin. Örneğin
+`https://wantapi.com/assets/images/iphone.png` için hedef
+`assets/images/wantapi/iphone.png` olur. A02 verisinde 20 ürün ve bannerla
+birlikte 21 PNG bulunur. Eksik görselin yerinde bir simge gösterilir.
 
 ## Doğrulama ve çalıştırma
 
