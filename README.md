@@ -1,6 +1,6 @@
 # Vitrio - Mini Katalog Uygulaması
 
-![Vitrio logosu](assets/images/brand/vitrio-logo.png)
+<img src="assets/images/brand/vitrio-logo-dark.png" alt="Vitrio logosu" width="320">
 
 Flutter ve Dart ile eğitim ve pratik amacıyla geliştirilen Android katalog uygulaması.
 
@@ -51,9 +51,19 @@ USB hata ayıklaması açık ARM64 telefonu bağlayın ve bilgisayarı yetkilend
 
 ## Ekran görüntüleri
 
-Gerçek Samsung cihazından alınan [boş sepet](docs/screenshots/empty_cart.png) ve
-[checkout bildirimi](docs/screenshots/checkout.png) görüntüleri. WantAPI görselleri
-içeren katalog görüntüleri yeniden dağıtım izni doğrulanmadığından burada yayımlanmaz.
+<table>
+  <tr>
+    <td align="center"><img src="docs/screenshots/empty_cart.png" alt="Boş sepet ekranı" width="240"></td>
+    <td align="center"><img src="docs/screenshots/checkout.png" alt="Checkout bildirimi" width="240"></td>
+  </tr>
+  <tr>
+    <td align="center">Boş sepet</td>
+    <td align="center">Checkout bildirimi</td>
+  </tr>
+</table>
+
+Gerçek Samsung cihazından alınmıştır. WantAPI görselleri içeren katalog, fiyat filtresi
+ve dolu sepet görüntüleri yeniden dağıtım izni doğrulanmadığından burada yayımlanmaz.
 
 ## Kaynak
 
