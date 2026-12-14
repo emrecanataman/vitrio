@@ -3,6 +3,8 @@
 import 'package:flutter/material.dart';
 
 import '../models/product.dart';
+import '../cart.dart';
+import 'cart_screen.dart';
 import '../widgets/catalog_image.dart';
 import 'product_detail_screen.dart';
 
@@ -17,11 +19,7 @@ enum _Price {
 
   bool accepts(Product product) {
     if (this == all) return true;
-    if (product.currency != 'USD' ||
-        !RegExp(r'^\$\d{1,3}(,\d{3})*$').hasMatch(product.price))
-      return false;
-    final amount = int.tryParse(product.price.substring(1).replaceAll(',', ''));
-    if (amount == null) return false;
+    final amount = priceCents(product) ~/ 100;
     return this ==
         (amount < 500
             ? low
@@ -32,8 +30,9 @@ enum _Price {
 }
 
 class CatalogScreen extends StatefulWidget {
-  const CatalogScreen({super.key, required this.products});
+  const CatalogScreen({super.key, required this.products, required this.cart});
   final Future<List<Product>> products;
+  final Cart cart;
   @override
   State<CatalogScreen> createState() => _CatalogScreenState();
 }
@@ -92,7 +91,36 @@ class _CatalogScreenState extends State<CatalogScreen> {
                     child: Column(
                       crossAxisAlignment: CrossAxisAlignment.start,
                       children: [
-                        Text('Kareç', style: type.headlineLarge),
+                        Row(
+                          children: [
+                            Image.asset(
+                              'assets/images/brand/vitrio-logo.png',
+                              height: 44,
+                              width: 144,
+                              fit: BoxFit.contain,
+                            ),
+                            const Spacer(),
+                            IconButton(
+                              tooltip: 'Sepet, ${widget.cart.count} ürün',
+                              onPressed: () => Navigator.push(
+                                context,
+                                MaterialPageRoute<void>(
+                                  builder: (_) => CartScreen(
+                                    cart: widget.cart,
+                                    onChanged: () => setState(() {}),
+                                  ),
+                                ),
+                              ).then((_) => setState(() {})),
+                              icon: Badge(
+                                backgroundColor: colors.secondary,
+                                textColor: colors.onSecondary,
+                                isLabelVisible: widget.cart.count > 0,
+                                label: Text('${widget.cart.count}'),
+                                child: const Icon(Icons.shopping_bag_outlined),
+                              ),
+                            ),
+                          ],
+                        ),
                         const SizedBox(height: 16),
                         Row(
                           children: [
@@ -254,7 +282,11 @@ class _CatalogScreenState extends State<CatalogScreen> {
                                     scale.scale(14) * 2.7,
                               ),
                           itemCount: items.length,
-                          itemBuilder: (_, index) => _ProductCard(items[index]),
+                          itemBuilder: (_, index) => _ProductCard(
+                            items[index],
+                            widget.cart,
+                            () => setState(() {}),
+                          ),
                         );
                       },
                     ),
@@ -267,8 +299,10 @@ class _CatalogScreenState extends State<CatalogScreen> {
 }
 
 class _ProductCard extends StatelessWidget {
-  const _ProductCard(this.product);
+  const _ProductCard(this.product, this.cart, this.onChanged);
   final Product product;
+  final Cart cart;
+  final VoidCallback onChanged;
 
   @override
   Widget build(BuildContext context) {
@@ -284,7 +318,8 @@ class _ProductCard extends StatelessWidget {
             context,
             MaterialPageRoute<void>(
               settings: RouteSettings(arguments: product),
-              builder: (_) => const ProductDetailScreen(),
+              builder: (_) =>
+                  ProductDetailScreen(cart: cart, onChanged: onChanged),
             ),
           );
         },
@@ -310,7 +345,7 @@ class _ProductCard extends StatelessWidget {
             FittedBox(
               fit: BoxFit.scaleDown,
               child: Text(
-                '${product.price} ${product.currency}',
+                displayPrice(product),
                 style: type.titleMedium!.copyWith(
                   color: theme.colorScheme.primary,
                 ),

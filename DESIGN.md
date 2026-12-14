@@ -1,5 +1,5 @@
 ---
-name: Kareç
+name: Vitrio
 description: Android ürün kataloğu için Sergi etiketi
 colors:
   primary: "#337475"
@@ -56,13 +56,13 @@ components:
     textColor: "{colors.ink}"
 ---
 
-# Design System: Kareç
+# Design System: Vitrio
 
 ## Overview
 
 **Sergi etiketi**
 
-Kareç’te her ürünün kendi alanı var. Beyaz zeminde kare fotoğrafın hemen altında model adı ve kısa tanıtım yer alır.
+Vitrio’te her ürünün kendi alanı var. Beyaz zeminde kare fotoğrafın hemen altında model adı ve kısa tanıtım yer alır.
 
 Yan yana duran ürünlerin fiyatları aynı hizada biter. Detaya geçince aynı fotoğraf büyür ve etiketin altında teknik bilgiler açılır.
 
@@ -109,3 +109,7 @@ Arama ve filtre köşeleri 10 dp, görseller ve ürünün dokunma alanı 12 dp y
 
 - **Don't** Fotoğrafın üzerine fiyat veya rozet bindirme.
 - **Don't** Ürünleri gölgeyle ayırma.
+
+## A03 marka ve sepet
+
+Vitrio ana logosu katalog başlığındadır. Turuncu ve petrol rolleri korunur. Sepette ürünler gölgesiz satırlarda ve tam sayı USD hesabıyla görünür.

@@ -1,4 +1,4 @@
-# Kareç
+# Vitrio
 
 Android için çevrimdışı teknoloji kataloğu. Ürünleri fotoğraflarından keşfedin,
 ada göre arayın, USD fiyatına göre süzün ve teknik özelliklerini inceleyin.
@@ -39,3 +39,7 @@ flutter build apk --debug --target-platform android-arm64
 USB hata ayıklaması açık ARM64 telefonu bağlayın ve bilgisayarı yetkilendirin.
 `flutter devices` çıktısındaki Android cihaz kimliğini kullanarak
 `flutter run -d <cihaz-kimliği>` çalıştırın.
+
+## Sepet
+
+Ürün detayından sepete ekleyin. Sepette adet değiştirin veya ürünü çıkarın. Siparişi tamamla yalnızca yerel simülasyondur, gerçek ödeme yapılmaz.

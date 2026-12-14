@@ -5,6 +5,7 @@ import 'dart:async';
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:mini_catalog/main.dart';
+import 'package:mini_catalog/cart.dart';
 import 'package:mini_catalog/models/product.dart';
 import 'package:mini_catalog/screens/catalog_screen.dart';
 import 'package:mini_catalog/screens/product_detail_screen.dart';
@@ -43,7 +44,7 @@ void main() {
             size: const Size(340, 780),
             textScaler: TextScaler.linear(scale),
           ),
-          child: CatalogScreen(products: Future.value(items)),
+          child: CatalogScreen(products: Future.value(items), cart: Cart()),
         ),
       ),
     );
@@ -91,7 +92,9 @@ void main() {
   testWidgets('Yükleme ve veri hatası', (tester) async {
     final result = Completer<List<Product>>();
     await tester.pumpWidget(
-      MaterialApp(home: CatalogScreen(products: result.future)),
+      MaterialApp(
+        home: CatalogScreen(products: result.future, cart: Cart()),
+      ),
     );
     expect(find.byType(LinearProgressIndicator), findsOneWidget);
     result.completeError(const FormatException());

@@ -5,7 +5,7 @@ primary_target: "lib/screens/catalog_screen.dart"
 related_targets: ["lib/screens/product_detail_screen.dart"]
 ---
 
-# Kareç — Katalog ve detay
+# Vitrio — Katalog ve detay
 
 Mode: Operate. Android telefonda aydınlık ortamda fotoğraftan ürüne, özelliklere ve geri. Kullanıcı Sergi etiketi taslağını seçti.
 
@@ -17,7 +17,7 @@ Mode: Operate. Android telefonda aydınlık ortamda fotoğraftan ürüne, özell
 
 **STORY** Fotoğrafları tara, isim ara, fiyat seç. Kareye dokununca aynı fotoğraf detayda büyür. Geri hareketi seçimleri korur.
 
-**FIRST VIEWPORT** 20 dp kenar, büyük sıkı Kareç başlığı, gri arama yanında turuncu Fiyat, tam oranlı banner, sonuç adedi ve aralıklı iki eş kare. Altında ad, iki satır kısa metin, hizalı fiyat.
+**FIRST VIEWPORT** 20 dp kenar, büyük sıkı Vitrio başlığı, gri arama yanında turuncu Fiyat, tam oranlı banner, sonuç adedi ve aralıklı iki eş kare. Altında ad, iki satır kısa metin, hizalı fiyat.
 
 **FORM** 1. Sergi etiketi, pick.html, code-led. seed:e1e8f0f2e503d62a
 

@@ -3,16 +3,17 @@
 import 'package:flutter/material.dart';
 
 import 'screens/catalog_screen.dart';
+import 'cart.dart';
 import 'services/product_service.dart';
 
 void main() {
   WidgetsFlutterBinding.ensureInitialized();
   runApp(
     MaterialApp(
-      title: 'Kareç',
+      title: 'Vitrio',
       debugShowCheckedModeBanner: false,
       theme: catalogTheme(),
-      home: CatalogScreen(products: loadProducts()),
+      home: CatalogScreen(products: loadProducts(), cart: Cart()),
     ),
   );
 }

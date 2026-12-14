@@ -1,5 +1,5 @@
 name: mini_catalog
-description: Kareç teknoloji kataloğu
+description: Vitrio teknoloji kataloğu
 publish_to: none
 version: 0.1.0+1
 
@@ -19,3 +19,4 @@ flutter:
   assets:
     - assets/data/products.json
     - assets/images/wantapi/
+    - assets/images/brand/

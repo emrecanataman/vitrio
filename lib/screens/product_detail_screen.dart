@@ -3,10 +3,17 @@
 import 'package:flutter/material.dart';
 
 import '../models/product.dart';
+import '../cart.dart';
 import '../widgets/catalog_image.dart';
 
 class ProductDetailScreen extends StatelessWidget {
-  const ProductDetailScreen({super.key});
+  const ProductDetailScreen({
+    super.key,
+    required this.cart,
+    required this.onChanged,
+  });
+  final Cart cart;
+  final VoidCallback onChanged;
 
   @override
   Widget build(BuildContext context) {
@@ -14,6 +21,21 @@ class ProductDetailScreen extends StatelessWidget {
     final theme = Theme.of(context);
     final type = theme.textTheme;
     return Scaffold(
+      bottomNavigationBar: SafeArea(
+        child: Padding(
+          padding: const EdgeInsets.all(16),
+          child: FilledButton(
+            onPressed: () {
+              cart.add(item);
+              onChanged();
+              ScaffoldMessenger.of(
+                context,
+              ).showSnackBar(const SnackBar(content: Text('Sepete eklendi')));
+            },
+            child: const Text('Sepete ekle'),
+          ),
+        ),
+      ),
       appBar: AppBar(
         leading: IconButton(
           tooltip: 'Geri',
@@ -44,7 +66,7 @@ class ProductDetailScreen extends StatelessWidget {
             ),
             const SizedBox(height: 12),
             Text(
-              '${item.price} ${item.currency}',
+              displayPrice(item),
               style: type.titleLarge!.copyWith(
                 color: theme.colorScheme.primary,
               ),

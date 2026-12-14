@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "generatedAt": "2026-12-14T21:05:12+03:00",
-  "title": "Design System: Kareç",
+  "title": "Design System: Vitrio",
   "extensions": {
     "colorMeta": {
       "primary": {
@@ -166,7 +166,7 @@
   ],
   "narrative": {
     "northStar": "Sergi etiketi",
-    "overview": "Kareç’te her ürünün kendi alanı var. Beyaz zeminde kare fotoğrafın hemen altında model adı ve kısa tanıtım yer alır.\n\nYan yana duran ürünlerin fiyatları aynı hizada biter. Detaya geçince aynı fotoğraf büyür ve etiketin altında teknik bilgiler açılır.",
+    "overview": "Vitrio’te her ürünün kendi alanı var. Beyaz zeminde kare fotoğrafın hemen altında model adı ve kısa tanıtım yer alır.\n\nYan yana duran ürünlerin fiyatları aynı hizada biter. Detaya geçince aynı fotoğraf büyür ve etiketin altında teknik bilgiler açılır.",
     "keyCharacteristics": [
       "Tam kadraj fotoğraf",
       "Çerçevesiz iki sütun",
